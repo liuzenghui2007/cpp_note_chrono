@@ -41,7 +41,7 @@ void case2()
     //auto  i{0} ;
     auto  x = 1.0;
 
-    auto  str = "hello"s;
+    auto  str = "hello";
     //auto  str = "hello";
     //decltype("hello")  str = "hello";
 

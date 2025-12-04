@@ -36,3 +36,9 @@ a.out
 *.swp
 *.pb.*
 example_*_cpp*
+cmake-build-debug/
+.idea/
+.vscode/
+.DS_Store
+.cursorrules
+.cursorignore
